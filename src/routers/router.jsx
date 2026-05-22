@@ -5,7 +5,7 @@ import Root from "../Root/Root";
 import Login from "../pages/Login/Login";
 import Register from "../pages/Register/Register";
 import ProfileDashboard from "../pages/ProfileDashboard/ProfileDashboard";
-import AdminDashboard from "../pages/AdminDashboard/AdminDashboard";
+import AdminDashboard from "../pages/AdminDashboard/AdminDashboard.jsx";
 import DonorForm from "../pages/DonorFrom/DonorFrom";
 import FindDonors from "../pages/FindDonors/FindDonors";
 import PrivateRoute from "./privateRoutes";

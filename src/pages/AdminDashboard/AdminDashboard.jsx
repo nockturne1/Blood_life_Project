@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import Sidebar from "../../components/Sidebar/Sidebar";
-import StatCard from "../../components/StatCard/StatCard";
+import Sidebar from "../../Components/Sidebar/Sidebar";
+import StatCard from "../../Components/StatCard/StatCard";
 import { getDonors, getRequests } from "../../api";
 import Donors from "../Donors/Donors";
 import Requests from "../Requests/Requests";
