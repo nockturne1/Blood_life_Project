@@ -1,7 +1,7 @@
 import { useState } from "react";
 import axios from "axios";
 
-const BASE_URL = "http://localhost:3000/api";
+const BASE_URL = "https://blood-life-project-server.onrender.com/api";
 
 const DonorForm = () => {
   const [form, setForm] = useState({

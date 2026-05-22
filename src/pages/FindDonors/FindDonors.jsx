@@ -16,8 +16,8 @@ export default function FindDonors() {
 
   const loadData = async () => {
     try {
-      const donorRes = await axios.get("http://localhost:3000/api/donors");
-      const requestRes = await axios.get("http://localhost:3000/api/requests");
+      const donorRes = await axios.get("https://blood-life-project-server.onrender.com/api/donors");
+      const requestRes = await axios.get("https://blood-life-project-server.onrender.com/api/requests");
 
       setDonors(donorRes.data);
       setRequests(requestRes.data);
@@ -52,7 +52,7 @@ export default function FindDonors() {
   // 🩸 REQUEST BLOOD
   const handleRequest = async (donor) => {
     try {
-      await axios.post("http://localhost:3000/api/requests", {
+      await axios.post("https://blood-life-project-server.onrender.com/api/requests", {
         donorId: donor._id,
         name: donor.name,
         blood: donor.bloodGroup,
